@@ -1,0 +1,4 @@
+flask==2.3.3
+boto3==1.28.17
+requests==2.31.0
+cryptography==41.0.3
